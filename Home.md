@@ -1,0 +1,1 @@
+Hello and how do you install this on ToprakOS! Actually its pretty easy just type tget -D paket and youre done
